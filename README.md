@@ -26,6 +26,18 @@ We don't compete with AI. We put it to work beside you. AI takes the routine wor
 
 Small and growing businesses · Institutions such as churches and schools · Larger businesses · Creators and personal brands
 
+### Why we exist
+
+So that AI lifts the people and organisations who serve others, instead of leaving them behind.
+
+**Vision:** East Africa's most trusted partner for putting AI to work in organisations that serve people.
+
+### How we work
+
+Truth first · People keep the human parts · Care with people's data · Simple and useful · Stewardship and excellence
+
+A person stays in charge of every AI we build. Read [how we use AI responsibly](https://ordinalisdigital.github.io/responsible-ai.html).
+
 ### Our work
 
 See the portfolio: **[ordinalisdigital.github.io](https://ordinalisdigital.github.io)**
