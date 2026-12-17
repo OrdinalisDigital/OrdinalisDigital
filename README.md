@@ -36,7 +36,7 @@ So that AI lifts the people and organisations who serve others, instead of leavi
 
 Truth first · People keep the human parts · Care with people's data · Simple and useful · Stewardship and excellence
 
-A person stays in charge of every AI we build. Read [how we use AI responsibly](https://ordinalisdigital.github.io/responsible-ai.html).
+We build AI to work beside people, with a person able to step in. Read [our approach to AI](https://ordinalisdigital.github.io/responsible-ai.html).
 
 ### Our work
 
