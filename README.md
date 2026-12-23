@@ -5,22 +5,22 @@
   </picture>
 </p>
 
-<h3 align="center">Put AI to work.</h3>
-<p align="center">We help businesses, institutions and personal brands stay relevant with AI, not replaced by it.</p>
+<h3 align="center">Make technology work for your business.</h3>
+<p align="center">Ordinalis Digital bridges the gap between technology and everyday business. We make technology understandable, accessible and useful so businesses can operate better and prepare for the future.</p>
 
 ---
 
 ### What we do
 
-We don't compete with AI. We put it to work beside you. AI takes the routine work; you keep your relationships, your judgement and your own voice.
+We start with the way you work, then help you understand technology, choose what fits and plan practical improvements. AI is one useful capability within technology, not the answer to every problem. Our current areas of focus include:
 
 | | |
 |---|---|
-| **AI assistants** | Answer customers, members or fans on WhatsApp, a website or an app, and hand hard questions to a person. |
-| **AI tools that save time** | Automatic replies, reminders, reports and content help, with a person finishing the work. |
-| **Found by AI** | Show up when people ask ChatGPT, Google or other AI tools. |
-| **AI-powered apps and websites** | The app or website your people use, with the AI built in. |
-| **AI setup and training** | AI set up across a team or institution, with staff trained to use it well. |
+| **AI assistants** | Explore assistants that answer routine questions and hand difficult ones to a person. |
+| **AI tools that save time** | Explore replies, reminders, reports and content assistance, keeping people involved. |
+| **Found by AI** | Make accurate, useful business information easier for people and AI tools to find. Appearance or accuracy in AI answers cannot be guaranteed. |
+| **AI-powered apps and websites** | Explore apps and websites with useful AI features where appropriate. |
+| **AI setup and training** | Explore AI setup and practical training for teams and institutions. |
 
 ### Who it's for
 
@@ -28,15 +28,15 @@ Small and growing businesses · Institutions such as churches and schools · Lar
 
 ### Why we exist
 
-So that AI lifts the people and organisations who serve others, instead of leaving them behind.
+To make useful technology easier to understand and adopt, without losing the human judgement that businesses depend on.
 
-**Vision:** East Africa's most trusted partner for putting AI to work in organisations that serve people.
+**Vision:** To become a trusted partner for practical business technology in Kenya and beyond.
 
 ### How we work
 
 Truth first · People keep the human parts · Care with people's data · Simple and useful · Stewardship and excellence
 
-We build AI to work beside people, with a person able to step in. Read [our approach to AI](https://ordinalisdigital.github.io/responsible-ai.html).
+We choose technology that fits the work, with a person able to step in when AI is used. Read [our approach to AI](https://ordinalisdigital.github.io/responsible-ai.html).
 
 ### Our work
 
@@ -48,4 +48,4 @@ See the portfolio: **[ordinalisdigital.github.io](https://ordinalisdigital.githu
 
 [YouTube](https://www.youtube.com/@ordinalisdigital) · [Instagram](https://www.instagram.com/ordinalisdigital/) · [TikTok](https://www.tiktok.com/@ordinalis.digital) · [X](https://x.com/OrdinalisKE)
 
-<sub>Based in Embu, Kenya. Working with clients anywhere. Ordinalis Digital is a brand of Ordinalis Technologies Limited.</sub>
+<sub>Based in Embu, Kenya.</sub>
