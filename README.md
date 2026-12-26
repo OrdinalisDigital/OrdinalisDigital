@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/ordinalis-lockup-v02.png" alt="Ordinalis Digital" width="420">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ordinalis-lockup-dark-v05.png">
+    <img src="assets/ordinalis-lockup-light-v05.png" alt="Ordinalis Digital" width="420">
+  </picture>
 </p>
 
 <h3 align="center">Put AI to work.</h3>
